@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  xiaohongshu-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: xiaohongshu-mcp-python
+    ports:
+      - "18060:18060"
+    volumes:
+      - ./data:/app/data          # Cookie 存储
+      - ./images:/app/images      # 图片存储
+      - ./logs:/app/logs          # 日志存储
+    environment:
+      - HOST=0.0.0.0
+      - PORT=18060
+      - HEADLESS=true
+      - BROWSER_BIN_PATH=/usr/bin/chromium
+      - COOKIES_PATH=/app/data/cookies.json
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:18060/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

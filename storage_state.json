@@ -1,0 +1,214 @@
+{
+  "cookies": [
+    {
+      "name": "abRequestId",
+      "value": "40f469b7-57c3-5402-af7e-722f29dff95e",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800166244.359905,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "webBuild",
+      "value": "5.7.0",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "a1",
+      "value": "19bca93d6c76pxxgpbqh1n9d0merwfdgbt5jlwuu030000353706",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800166245,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "webId",
+      "value": "3572926ad7c9bfcf0f641a92b3638862",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800166245,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gid",
+      "value": "yjDS0jddJjD8yjDS0jqfK9E7SWKUCCkUDAxy278Ijf86dVq8FEifk1888q2qW8K8JiJSDJy0",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1803198118.290262,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "web_session",
+      "value": "0400697cad626eb3dc8d417a5e3b4b3cba4070",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800168872.079041,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "id_token",
+      "value": "VjEAAIRySqjLXlGDNiZ1lUsvygOpKAmxD+EbJRZTnHLL9BCWTrp6Lli3A6In6kqXSZ7HSPbAX/R/7/PFibdsNmO72qqTQpzzhpHvvJhezLfnkewNsX4coxt5QNuwQSiDxy89YqjG",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800168872.079108,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "xsecappid",
+      "value": "xhs-pc-web",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800184470,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "websectiga",
+      "value": "82e85efc5500b609af1166aaf086ff8aa4261153a448ef0be5b17417e4512f28",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1768907492,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "unread",
+      "value": "{%22ub%22:%22695f9264000000000b008005%22%2C%22ue%22:%2269693245000000000a02e5e0%22%2C%22uc%22:23}",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "loadts",
+      "value": "1768648470557",
+      "domain": ".xiaohongshu.com",
+      "path": "/",
+      "expires": 1800184470,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.xiaohongshu.com",
+      "localStorage": [
+        {
+          "name": "MF_STATISTICS",
+          "value": "{\"timestamp\":1768648444038,\"visitTimes\":5,\"readFeedCount\":0}"
+        },
+        {
+          "name": "dsllt",
+          "value": "1768648470646"
+        },
+        {
+          "name": "XHS_STRATEGY_BOX",
+          "value": "{\"firstVisit-\":false}"
+        },
+        {
+          "name": "NEW_XHS_ABTEST_REPORT_KEY",
+          "value": "{\"3572926ad7c9bfcf0f641a92b36388625bc2a6e119db470001c08cdb40f469b7-57c3-5402-af7e-722f29dff95e\":\"2026-01-17\"}"
+        },
+        {
+          "name": "xhs-pc-search-history-5bc2a6e119db470001c08cdb",
+          "value": "[\"\u676d\u5dde\u4f59\u676d\",\"\u4f59\u676d \u4eb2\u5b50\u6d3b\u52a8\",\"\u4f59\u676d\",\"\u4f59\u676d\u4eb2\u5b50\u6d3b\u52a8\"]"
+        },
+        {
+          "name": "guide-ExploreMoreGuide",
+          "value": "{\"neverShowAgainFlag\":false,\"hasShownFlag\":false,\"lastShowTime\":1768638113058}"
+        },
+        {
+          "name": "guide-ImageNoteGuide",
+          "value": "{\"neverShowAgainFlag\":false,\"hasShownFlag\":false,\"lastShowTime\":1768638113058}"
+        },
+        {
+          "name": "b1b1",
+          "value": "1"
+        },
+        {
+          "name": "p1",
+          "value": "1"
+        },
+        {
+          "name": "xhs-search-hotspot-hide-time",
+          "value": "0"
+        },
+        {
+          "name": "last_tiga_update_time",
+          "value": "1768648292921"
+        },
+        {
+          "name": "UNREAD_NOTE_INFO",
+          "value": "{\"cachedFeeds\":[],\"unreadBeginNoteId\":\"695f9264000000000b008005\",\"unreadEndNoteId\":\"69693245000000000a02e5e0\",\"unreadNoteCount\":23,\"timestamp\":0}"
+        },
+        {
+          "name": "sdt_source_storage_key",
+          "value": "{\"desVersion\":\"2\",\"commonPatch\":[\"/fe_api/burdock/v2/note/post\",\"/api/sns/web/v1/comment/post\",\"/api/sns/web/v1/note/like\",\"/api/sns/web/v1/note/collect\",\"/api/sns/web/v1/user/follow\",\"/api/sns/web/v1/feed\",\"/api/sns/web/v1/login/activate\",\"/api/sns/web/v1/note/metrics_report\",\"/api/redcaptcha\",\"/api/store/jpd/main\",\"/phoenix/api/strategy/getAppStrategy\",\"/web_api/sns/v2/note\"],\"signVersion\":\"1\",\"url\":\"https://fe-static.xhscdn.com/as/v2/fp/962356ead351e7f2422eb57edff6982d.js\",\"reportUrl\":\"/api/sec/v1/shield/webprofile\",\"validate\":true,\"signUrl\":\"https://fe-static.xhscdn.com/as/v1/f218/a15/public/04b29480233f4def5c875875b6bdc3b1.js\",\"xhsTokenUrl\":\"https://fe-static.xhscdn.com/as/v1/3e44/public/bf7d4e32677698655a5cadc581fd09b3.js\",\"extraInfo\":{\"dsUrl\":\"https://fe-static.xhscdn.com/as/v2/ds/6545c70e73d7e06896b3c574a70b5438.js\"}}"
+        },
+        {
+          "name": "xhs-pc-theme",
+          "value": "system"
+        },
+        {
+          "name": "b1",
+          "value": "I38rHdgsjopgIvesdVwgIC+oIELmBZ5e3VwXLgFTIxS3bqwErFeexd0ekncAzMFYnqthIhJeSnMDKutRI3KsYorWHPtGrbi0P9WfIi/eWc6eYqtyQApPI37ekmR6QL+5Ii6sdneeSfqYHqwl2qt5B0DBIx+PGDi/sVtkIx0sxuwr4qtiIhuaIE3e3LV0I3VTIC7e0utl2ADmsLveDSKsSPw5IEvsiVtJOqw8BuwfPpdeTFWOIx4TIiu6ZPwrPut5IvlaLbgs3qtxIxes1VwHIkumIkIyejgsY/WTge7eSqte/D7sDcpipedeYrDtIC6eDVw2IENsSqtlnlSuNjVtIvoekqt3cZ7sVo4gIESyIhE2+9DUIvzy4I8OIic7ZPwAIviv4o/sDLds6PwVIC7eSd7ej9S4IEvs3IPMtVwUIids3s/sxZNeiVtbcUeeYVwhIv4nceoedVwELnJsSVwmIxltIxZSouwOgVwpsr4heU/e6LveDPwFIvgs1ros1DZiIi7sjbos3grFIE0sDqwHIvmZaVtf/uwpIE7sDqwxIiNs3uw5IkvsdqtlwuwLoVtUI3zXIvVr27lk2Ive1utCIEDtIkJeYut4bYRtn/0ejgI7Ih4s2uwfJPwSI35skqwWGD5s6WAs3phwIhos3fOs3utscPwaICJsWPw5IiJekeqLICKejd/sfPtUIx7sxuwD4BYaIhQgIv5s1M6e6gvs3zoeYuwmIhkiIhD5cVwrIxusIkNe1I+Vyn3edPwpIkPGzVw5Q95sSlgeYVweeutZIxh8Ii8ZLuwK8Pt2IxosVb3exVt2ZVwgIiHwrPt6IiVdN0LAIiosjL3sVp/eTVw/NVtlIkrxIx3sxqtiIhvekpMIIv+NHZEHIv8gIv7ekPwLgPttNqtxI3DlIhdskINejVwo2nInIEVlpPtMQVtiIkqtIibxIkbaIkKe1lJsTpZDHuwkI3WDzPtbrqtAIhKeDeFFIi4Tsa0edPw6eutVPjca+oPZI3D6bPw9Ik7e6YugIkZ="
+        },
+        {
+          "name": "xhs_context_networkQuality",
+          "value": "GOOD"
+        }
+      ]
+    },
+    {
+      "origin": "https://creator.xiaohongshu.com",
+      "localStorage": [
+        {
+          "name": "b1b1",
+          "value": "1"
+        },
+        {
+          "name": "p1",
+          "value": "2"
+        },
+        {
+          "name": "sdt_source_storage_key",
+          "value": "{\"validate\":false,\"signUrl\":\"https://fe-static.xhscdn.com/as/v1/f218/a15/public/04b29480233f4def5c875875b6bdc3b1.js\",\"xhsTokenUrl\":\"https://fe-static.xhscdn.com/as/v1/3e44/public/bf7d4e32677698655a5cadc581fd09b3.js\",\"extraInfo\":{},\"url\":\"https://fe-static.xhscdn.com/as/v2/fp/962356ead351e7f2422eb57edff6982d.js\",\"reportUrl\":\"/api/sec/v1/shield/webprofile\",\"desVersion\":\"2\",\"commonPatch\":[\"/fe_api/burdock/v2/note/post\",\"/api/sns/web/v1/comment/post\",\"/api/sns/web/v1/note/like\",\"/api/sns/web/v1/note/collect\",\"/api/sns/web/v1/user/follow\",\"/api/sns/web/v1/feed\",\"/api/sns/web/v1/login/activate\",\"/api/sns/web/v1/note/metrics_report\",\"/api/redcaptcha\",\"/api/store/jpd/main\",\"/phoenix/api/strategy/getAppStrategy\",\"/web_api/sns/v2/note\"],\"signVersion\":\"1\"}"
+        },
+        {
+          "name": "b1",
+          "value": "I38rHdgsjopgIvesdVwgIC+oIELmBZ5e3VwXLgFTIxS3bqwErFeexd0ekncAzMFYnqthIhJeSnMDKutRI3KsYorWHPtGrbi0P9WfIi/eWc6eYqtyQApPI37ekmR1QL+5Ii6sdnoeSfqYHqwl2qt5B0DoIx+PGDi/sVtkIx0sxuwr4qtiIhuaIE3e3LV0I3VTIC7e0utl2ADmsLveDSKsSPw5IEvsiVtJOqw8BuwfPpdeTFWOIx4TIiu6ZPwrPut5IvlaLbgs3qtxIxes1VwHIkumIkIyejgsY/WTge7eSqte/D7sDcpipedeYrDtIC6eDVw2IENsSqtlnlSuNjVtIvoekqt3cZ7sVo4gIESyIhE4+9DUIvzy4I8OIic7ZPwAIviv4o/sDLds6PwVIC7eSd7ej/z4IEve6MPMtVwUIids3s/sxZNeiVtbcUeeYVwhIv4nce7edqw5LfesDuwPIxltIxZSouwOgVwpsr4heU/e6LveDPwFIvgs1ros1DZiIi7sjbos3grFIE0sDqwHIvmZaVtfaVwBIE7sDqwxIv5edPtwIxOexVwGaqtEGut8I3ikI3HrN9idJcAe1uwFIiS4IE5eYuwQZbEqnA0sjeQuIkWLwqtQsPw3Ivoe6Vw3ylAsVb3s1Uq3IE0ex00ekqwbnPteICJeSPwiIh5eVAFLIv5eYBKeSPtUI37skqwuNdROIhHpICgs1rdeT7ee0FdsdutKIkhRI3bYZqtpIC4VIEvsxLqSwnvs0VtsIhpBbut14lNedMgeYuwpmPwZIir1IE4tmutPruwpIx5s0YOeDPwypVtsIEmweVtcIir9PYZhIxds6Les3FNe0qwFsVt7IxiuIiesYqtQIvveTgTsIEbiwj4UIhE5IEAeYqw7quwOwqwUICrRIh0skINskqwdmbklIvYy4W=="
+        },
+        {
+          "name": "last_tiga_update_time",
+          "value": "1768634189682"
+        },
+        {
+          "name": "xhs_context_networkQuality",
+          "value": "EXCELLENT"
+        }
+      ]
+    }
+  ]
+}

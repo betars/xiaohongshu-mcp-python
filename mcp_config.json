@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "xiaohongshu-stdio": {
+      "comment": "使用 stdio 协议连接 (推荐用于 Claude Desktop)",
+      "command": "python",
+      "args": [
+        "/Users/xjp/Documents/project/xiaohongshu/xiaohongshu-python/mcp_stdio.py"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/xjp/Documents/project/xiaohongshu/xiaohongshu-python",
+        "HEADLESS": "true"
+      }
+    },
+    "xiaohongshu-http": {
+      "comment": "使用 HTTP 协议连接 (推荐用于 Gemini CLI)",
+      "url": "http://localhost:18060/mcp",
+      "transport": "http"
+    },
+    "xiaohongshu-sse": {
+      "comment": "使用 SSE 协议连接 (需要先启动 HTTP 服务器)",
+      "url": "http://localhost:18060/sse",
+      "transport": "sse"
+    }
+  }
+}
